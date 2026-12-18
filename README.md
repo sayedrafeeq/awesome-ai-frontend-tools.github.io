@@ -4,7 +4,7 @@
 
 [![🚀 View Live Demo](https://img.shields.io/badge/🚀_View_Live_Demo-7c5cff?style=for-the-badge&logoColor=white)](https://sayedrafeeq.github.io/awesome-ai-frontend-tools.github.io/)
 
-![514+ tools](https://img.shields.io/badge/Tools-514%2B-7c5cff?style=for-the-badge)
+![515+ tools](https://img.shields.io/badge/Tools-515%2B-7c5cff?style=for-the-badge)
 ![16 categories](https://img.shields.io/badge/Categories-16-38d9c0?style=for-the-badge)
 ![MIT license](https://img.shields.io/badge/License-MIT-ffb454?style=for-the-badge)
 ![PRs welcome](https://img.shields.io/badge/PRs-Welcome-ff6b9d?style=for-the-badge)
@@ -21,7 +21,7 @@
 
 ## 🧭 What this is
 
-One clean, self-contained HTML file that lists **514 AI tools** across **16 categories**, each with a description, pricing tier, tags, and a direct link to the official site.
+One clean, self-contained HTML file that lists **515 AI tools** across **16 categories**, each with a description, pricing tier, tags, and a direct link to the official site.
 
 - 🔍 **Live search** and 🏷️ **category filters** — no build, no server, no dependencies.
 - 💰 **Pricing badges** — Free · Freemium · Paid · Open source.
@@ -46,7 +46,7 @@ One clean, self-contained HTML file that lists **514 AI tools** across **16 cate
 ![AI Models & SDKs](https://img.shields.io/badge/AI%20Models%20%26%20SDKs-42-ff8a8a?style=flat-square)
 ![Design & Collab](https://img.shields.io/badge/Design%20%26%20Collab-21-a3e26b?style=flat-square)
 ![Color, Type & Copy](https://img.shields.io/badge/Color%2C%20Type%20%26%20Copy-19-7ee0ff?style=flat-square)
-![Dev Tools & Build](https://img.shields.io/badge/Dev%20Tools%20%26%20Build-29-ff9d6b?style=flat-square)
+![Dev Tools & Build](https://img.shields.io/badge/Dev%20Tools%20%26%20Build-30-ff9d6b?style=flat-square)
 ![Analytics & Docs](https://img.shields.io/badge/Analytics%20%26%20Docs-25-b7a6ff?style=flat-square)
 
 | # | Category | Tools |
@@ -65,7 +65,7 @@ One clean, self-contained HTML file that lists **514 AI tools** across **16 cate
 | 12 | 🤖 AI Models & SDKs | 42 |
 | 13 | 🤝 Design & Collab | 21 |
 | 14 | 🌈 Color, Type & Copy | 19 |
-| 15 | 🔧 Dev Tools & Build | 29 |
+| 15 | 🔧 Dev Tools & Build | 30 |
 | 16 | 📊 Analytics & Docs | 25 |
 
 ---
@@ -105,7 +105,7 @@ python -m http.server 8000
 
 ```
 .
-├── index.html     # The list — 514 tools (self-contained)
+├── index.html     # The list — 515 tools (self-contained)
 ├── nginx.conf     # Static hosting config (Function Compute / nginx)
 ├── LICENSE        # MIT license
 └── README.md      # This file
